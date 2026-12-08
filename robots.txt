@@ -1,0 +1,22 @@
+# robots.txt - Reset Leader
+
+User-agent: *
+Allow: /
+Disallow: /obrigado.html
+Disallow: /apps-script/
+
+# Permite crawlers de IA para descoberta em busca generativa
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Sitemap
+Sitemap: https://resetleader.com.br/sitemap.xml
