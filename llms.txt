@@ -1,34 +1,51 @@
 # Reset Leader
 
-> Site de Fernando Miranda sobre liderança cristã e do livro RESET: Reiniciando sua visão
-> para impactar uma geração. O livro reúne 13 princípios práticos de liderança para quem
-> assumiu um ministério, com base em mais de 13 anos de experiência com adolescentes,
-> jovens e formação de líderes. Curitiba (PR), Brasil.
+> Site de Fernando Miranda sobre liderança cristã: o livro RESET (Reiniciando sua visão
+> para impactar uma geração), palestras e ministrações para igrejas, mentoria para líderes
+> e o blog da série Reset Leader. Curitiba (PR), Brasil.
 
 ## Páginas principais
 
-- [Início](https://resetleader.com.br/): apresentação do livro RESET, dos 13 princípios e do autor, com o Capítulo 1 gratuito.
-- [Política de Privacidade](https://resetleader.com.br/politica-de-privacidade.html): tratamento de dados pessoais conforme a LGPD.
+- [Início](https://resetleader.com.br/): livro RESET, palestras, mentoria, sobre o autor e Capítulo 1 gratuito.
+- [Palestras e ministrações](https://resetleader.com.br/#palestras): temas, formatos e formulário de convite para igrejas.
+- [Mentoria para líderes](https://resetleader.com.br/#mentoria): lista de interesse para as próximas turmas.
+- [Blog](https://resetleader.com.br/blog.html): artigos semanais da série Reset Leader.
+- [Política de Privacidade](https://resetleader.com.br/politica-de-privacidade.html)
 
 ## O livro RESET
 
 - Autor: Fernando Miranda
 - Formato: e-book, disponível na [Amazon](https://www.amazon.com.br/dp/B0FH7H2XQV)
 - Público: líderes cristãos, especialmente quem está assumindo um ministério
-- Os 13 princípios: liderança com o que se tem; que complementa; com visão; pela modelagem; com organização; pelo exemplo; que ministra; criativa; para sucessão; com empatia; comunicativa; pelo Espírito Santo; com humildade.
+- Os 13 princípios (liderança...): com o que se tem; que complementa; com visão; pela modelagem; com organização; pelo exemplo; que ministra; criativa; para sucessão; com empatia; comunicativa; pelo espírito santo; com humildade.
+
+## Artigos
+
+- [Ser, fazer, ter: a ordem que ninguém te ensinou](https://resetleader.com.br/artigo-ser-fazer-ter-a-ordem-que-ninguem-te-ensinou.html): Por que o que você faz hoje define quem você será capaz de se tornar amanhã
+- [Calúnia: o dia em que o líder vira réu](https://resetleader.com.br/artigo-calunia-o-dia-em-que-o-lider-vira-reu.html): Bem-aventurados os que são acusados injustamente por causa do Reino.
+- [Reinvenção: o líder que não se atualiza se aposenta sem perceber](https://resetleader.com.br/artigo-reinvencao-o-lider-que-nao-se-atualiza.html): Zona de conforto não é descanso. É desatenção disfarçada.
+- [Responsabilidade: o dia em que você para de procurar culpados](https://resetleader.com.br/artigo-responsabilidade-o-dia-em-que-voce-para-de-procurar-culpados.html): Enquanto a culpa for dos outros, a solução estará longe das suas mãos.
+- [Exposição: o caminho para uma experiência](https://resetleader.com.br/artigo-exposicao-o-caminho-para-uma-experiencia.html): Ao longo da caminhada cristã e da liderança, existe um princípio silencioso, mas extremamente poderoso: você é moldado diante daquilo ao que você se expõe.
+- [Pecado: o lodo escondido sob as águas tranquilas](https://resetleader.com.br/artigo-pecado-o-lodo-escondido-sob-aguas-tranquilas.html): Nem tudo que parece calmo é puro, líderes precisam discernir o que está escondido abaixo da superfície.
+- [Influência: o tipo de liderança que realmente transforma](https://resetleader.com.br/artigo-influencia-a-lideranca-que-realmente-transforma.html): Quem lidera pela força obtém resultados. Quem lidera pela influência forma pessoas.
+- [Dependência: quando Deus abre o caminho](https://resetleader.com.br/artigo-dependencia-quando-deus-abre-o-caminho.html): O desenvolvimento de habilidades jamais deve anular a dependência de Deus quando o assunto é o seu Reino.
+- [Ação: agir é melhor do que a ideia mais brilhante](https://resetleader.com.br/artigo-acao-agir-e-melhor-do-que-a-ideia-mais-brilhante.html): Enquanto permanecermos apenas no campo das ideias, nada mudará e nenhum impacto será gerado.
+- [A força da instrução: como ministrar e ensinar multiplica sua liderança](https://resetleader.com.br/artigo-a-forca-da-instrucao-ministrar-e-ensinar.html): Respeito e influência não se impõem pelo cargo, mas pela capacidade de compartilhar saberes e transformar vidas através da palavra.
+- [Direção: você sabe para onde está indo?](https://resetleader.com.br/artigo-direcao-voce-sabe-para-onde-esta-indo.html): A importância de chegar ao destino
+- [Ensine apesar de](https://resetleader.com.br/artigo-ensine-apesar-de.html): A virtude de transmitir mesmo quando não há motivos aparentes
+- [Motivação: um segredo escondido no fundo do coração](https://resetleader.com.br/artigo-motivacao-um-segredo-escondido-no-coracao.html): O que realmente nos encoraja a continuar, independente dos resultados
+- [Comunicação: um superpoder na liderança](https://resetleader.com.br/artigo-comunicacao-um-superpoder-na-lideranca.html): Como uma comunicação bem executada engaja sua equipe
+- [Observação: por que líderes observadores sempre estão à frente?](https://resetleader.com.br/artigo-observacao-por-que-lideres-observadores-estao-a-frente.html): Quando a intencionalidade em observar te leva a conquistar ótimos resultados.
+- [Constância: o que diferencia líderes de sonhadores](https://resetleader.com.br/artigo-constancia-o-que-diferencia-lideres-de-sonhadores.html): Ideias todos têm. Mas são poucos os que perseveram até o fim.
 
 ## Sobre o autor
 
 Fernando Miranda é presbítero na Assembleia de Deus em Curitiba, mentor de líderes e cofundador do @canalnaopare. É casado com a Chris e pai de Moisés, Elisa e Henrique. Coautor do devocional "Chamados Para Fora" (UMADC, 2022) e autor do e-book "O Desafio da Perseverança".
-
-## Conteúdo
-
-- [Newsletter Reset Leader (Substack)](https://fdinizmiranda.substack.com/): série semanal de artigos sobre liderança cristã.
-- [Pregações no YouTube](https://www.youtube.com/@canalbap)
-- [Instagram](https://www.instagram.com/fdinizmiranda/)
 
 ## Contato
 
 - E-mail: fdinizmiranda@gmail.com
 - WhatsApp: +55 41 99999-5387
 - Instagram: https://www.instagram.com/fdinizmiranda/
+- Newsletter: https://fdinizmiranda.substack.com/
+- YouTube: https://www.youtube.com/@canalbap
