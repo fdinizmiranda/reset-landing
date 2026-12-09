@@ -413,3 +413,20 @@ strong { color: var(--cream); font-weight: 700; }
   body::before, body::after, .nav-bar, .progress, .modal-overlay, .cookie-banner, .mobile-cta-bar { display: none !important; }
   .au, .as { opacity: 1; animation: none; }
 }
+
+/* ----- Imagens nos cards (padrão BlindCorp) ----- */
+.card.has-img { padding-top: 0; }
+.card-img { position: relative; margin: 0 -28px 22px; height: 190px; overflow: hidden; border-radius: 22px 22px 0 0; background: var(--navy-2); }
+.path-card .card-img { margin: 0 -30px 22px; }
+.post-card .card-img { margin: 0 -26px 20px; height: 170px; }
+.card-img img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(25%) brightness(.68) saturate(.9); transition: transform .6s cubic-bezier(.22,1,.36,1), filter .5s ease; }
+.card:hover .card-img img { transform: scale(1.06); filter: grayscale(0%) brightness(.85) saturate(1); }
+.card-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(4,9,15,.96) 0%, rgba(4,9,15,.35) 55%, rgba(11,29,58,.15) 100%); pointer-events: none; }
+.path-card.featured .card-img::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(160deg, rgba(200,150,62,.22), transparent 60%); pointer-events: none; }
+
+/* ----- Capa do livro ----- */
+.book-card { padding: 38px 32px 34px; }
+.book-cover { width: 230px; max-width: 70%; margin: 0 auto 24px; perspective: 900px; }
+.book-cover img { width: 100%; height: auto; border-radius: 6px 12px 12px 6px; box-shadow: -10px 18px 40px rgba(0,0,0,.6), 0 0 0 1px rgba(232,207,139,.15), inset 4px 0 8px rgba(255,255,255,.08); transform: rotateY(-8deg); transition: transform .6s cubic-bezier(.22,1,.36,1); }
+.book-card:hover .book-cover img { transform: rotateY(0deg) translateY(-4px); }
+.book-card .label { margin-bottom: 20px; display: block; }
